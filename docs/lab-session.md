@@ -85,4 +85,4 @@ DLL Xdebug yang digunakan diunduh dari [situs resmi Xdebug](https://xdebug.org/d
 
 ## Git dan GitHub
 
-Branch kerja: codex/testing-modul4. Implementasi tes dibuat sebagai commit khusus lokal. URL commit publik dan GitHub Issue belum tersedia karena publikasi memerlukan persetujuan setelah penolakan pemeriksaan otomatis. Draf isi/destinasi tersedia di [lab-session-github-issue.md](lab-session-github-issue.md). Laporan Word mencatat batas ini, tanpa tautan Issue atau commit publik yang direkayasa.
+Branch kerja: codex/testing-modul4. Implementasi tes dibuat sebagai commit khusus lokal 44ccb871ba40ba7d09f9a967c764b35c4622eb85. Laporan Word yang sudah diperiksa secara visual berada pada output/documents/White Box Testing CourtBook.docx. URL commit publik dan GitHub Issue belum tersedia karena publikasi memerlukan persetujuan setelah penolakan pemeriksaan otomatis. Draf isi/destinasi tersedia di [lab-session-github-issue.md](lab-session-github-issue.md). Laporan Word mencatat batas ini, tanpa tautan Issue atau commit publik yang direkayasa.
