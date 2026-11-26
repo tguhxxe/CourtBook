@@ -11,6 +11,9 @@
         <testsuite name="Feature">
             <directory>tests/Feature</directory>
         </testsuite>
+        <testsuite name="LabSession">
+            <directory>tests/LabSession</directory>
+        </testsuite>
     </testsuites>
     <source>
         <include>

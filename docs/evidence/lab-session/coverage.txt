@@ -1,0 +1,20 @@
+
+
+Code Coverage Report:
+  2026-11-26 17:07:00
+
+ Summary:
+  Classes:  0.00% (0/4)
+  Methods: 38.10% (8/21)
+  Paths:   37.14% (13/35)
+  Branches:   40.43% (19/47)
+  Lines:   54.76% (46/84)
+
+App\Http\Controllers\Customer\BookingController
+  Methods:  25.00% ( 1/ 4)   Paths:  20.00% (  1/  5)   Branches:  14.29% (  1/  7)   Lines:  23.08% (  3/ 13)
+App\Models\Booking
+  Methods:  14.29% ( 1/ 7)   Paths:  30.77% (  4/ 13)   Branches:  47.06% (  8/ 17)   Lines:  28.57% (  2/  7)
+App\Policies\BookingPolicy
+  Methods:  66.67% ( 2/ 3)   Paths:  60.00% (  3/  5)   Branches:  57.14% (  4/  7)   Lines:  66.67% (  2/  3)
+App\Services\Booking\BookingService
+  Methods:  57.14% ( 4/ 7)   Paths:  41.67% (  5/ 12)   Branches:  37.50% (  6/ 16)   Lines:  63.93% ( 39/ 61)

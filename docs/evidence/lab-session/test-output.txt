@@ -1,0 +1,50 @@
+PHPUnit 11.5.57 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.26 with Xdebug 3.5.3
+Configuration: D:\CourtBook\phpunit.lab.xml
+
+............................                                      28 / 28 (100%)
+
+Time: 00:03.384, Memory: 52.00 MB
+
+Booking Cancellation Double (Tests\LabSession\BookingCancellationDouble)
+ ✔ Mock verifies authorized booking is delegated once
+ ✔ Stub failure is propagated without success message
+ ✔ Mock verifies other customer never reaches service
+
+Booking Cancellation Integration (Tests\LabSession\BookingCancellationIntegration)
+ ✔ Cancellation releases all slots and records actual refund with data set "I01 unpaid no refund"
+ ✔ Cancellation releases all slots and records actual refund with data set "I02 partial default reason"
+ ✔ Cancellation releases all slots and records actual refund with data set "I03 fully paid custom reason"
+ ✔ Rejection preserves booking slots and refunds with data set "I04 unpaid refund request"
+ ✔ Rejection preserves booking slots and refunds with data set "I05 paid after 24h boundary"
+ ✔ Rejection preserves booking slots and refunds with data set "I06 cancelled terminal"
+ ✔ Rejection preserves booking slots and refunds with data set "I07 expired terminal"
+ ✔ Paid cancellation is accepted at exact 24h boundary and cannot repeat
+ ✔ Http owner can cancel and success message matches persisted state
+ ✔ Http non owner is forbidden and booking is untouched
+
+Booking Cancellation Unit (Tests\LabSession\BookingCancellationUnit)
+ ✔ Cancellation eligibility with data set "U01 held unpaid inside 24h"
+ ✔ Cancellation eligibility with data set "U02 confirmed unpaid inside 24h"
+ ✔ Cancellation eligibility with data set "U03 partial one second before deadline"
+ ✔ Cancellation eligibility with data set "U04 partial exactly 24h"
+ ✔ Cancellation eligibility with data set "U05 partial one second after deadline"
+ ✔ Cancellation eligibility with data set "U06 fully paid exactly 24h"
+ ✔ Cancellation eligibility with data set "U07 fully paid inside 24h"
+ ✔ Cancellation eligibility with data set "U08 expired unpaid"
+ ✔ Cancellation eligibility with data set "U09 cancelled paid"
+ ✔ Cancellation eligibility with data set "U10 held paid inside 24h"
+ ✔ Cancellation uses configured hours
+ ✔ Cancellation policy with data set "P01 owner customer"
+ ✔ Cancellation policy with data set "P02 other customer"
+ ✔ Cancellation policy with data set "P03 owner admin"
+ ✔ Cancellation policy with data set "P04 other admin"
+
+OK (28 tests, 89 assertions)
+
+Generating code coverage report in PHP format ... done [00:00.004]
+
+Generating code coverage report in Clover XML format ... done [00:00.013]
+
+Generating code coverage report in HTML format ... done [00:00.305]

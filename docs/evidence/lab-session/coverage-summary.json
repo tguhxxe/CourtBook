@@ -1,0 +1,294 @@
+{
+    "scope": "Four source files; method metrics for cancellation listed separately",
+    "files": {
+        "BookingController.php": {
+            "lines": [
+                3,
+                13
+            ],
+            "branches": [
+                1,
+                7
+            ],
+            "paths": [
+                1,
+                5
+            ]
+        },
+        "Booking.php": {
+            "lines": [
+                2,
+                7
+            ],
+            "branches": [
+                8,
+                17
+            ],
+            "paths": [
+                4,
+                13
+            ]
+        },
+        "BookingPolicy.php": {
+            "lines": [
+                2,
+                3
+            ],
+            "branches": [
+                4,
+                7
+            ],
+            "paths": [
+                3,
+                5
+            ]
+        },
+        "BookingService.php": {
+            "lines": [
+                39,
+                61
+            ],
+            "branches": [
+                6,
+                16
+            ],
+            "paths": [
+                5,
+                12
+            ]
+        }
+    },
+    "methods": {
+        "App\\Http\\Controllers\\Customer\\BookingController::index": {
+            "startLine": 15,
+            "endLine": 22,
+            "executableLines": 4,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Http\\Controllers\\Customer\\BookingController::store": {
+            "startLine": 24,
+            "endLine": 29,
+            "executableLines": 2,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Http\\Controllers\\Customer\\BookingController::show": {
+            "startLine": 31,
+            "endLine": 38,
+            "executableLines": 4,
+            "executedLines": 0,
+            "executableBranches": 4,
+            "executedBranches": 0,
+            "executablePaths": 2,
+            "executedPaths": 0,
+            "ccn": 2
+        },
+        "App\\Http\\Controllers\\Customer\\BookingController::cancel": {
+            "startLine": 40,
+            "endLine": 46,
+            "executableLines": 3,
+            "executedLines": 3,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::casts": {
+            "startLine": 11,
+            "endLine": 14,
+            "executableLines": 1,
+            "executedLines": 1,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::court": {
+            "startLine": 16,
+            "endLine": 19,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::user": {
+            "startLine": 21,
+            "endLine": 24,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::payments": {
+            "startLine": 26,
+            "endLine": 29,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::refunds": {
+            "startLine": 31,
+            "endLine": 34,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::remaining": {
+            "startLine": 36,
+            "endLine": 39,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 4,
+            "executedBranches": 0,
+            "executablePaths": 2,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Models\\Booking::canCancel": {
+            "startLine": 41,
+            "endLine": 44,
+            "executableLines": 1,
+            "executedLines": 1,
+            "executableBranches": 8,
+            "executedBranches": 7,
+            "executablePaths": 6,
+            "executedPaths": 3,
+            "ccn": 3
+        },
+        "App\\Policies\\BookingPolicy::view": {
+            "startLine": 10,
+            "endLine": 13,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 3,
+            "executedBranches": 0,
+            "executablePaths": 2,
+            "executedPaths": 0,
+            "ccn": 2
+        },
+        "App\\Policies\\BookingPolicy::pay": {
+            "startLine": 15,
+            "endLine": 18,
+            "executableLines": 1,
+            "executedLines": 1,
+            "executableBranches": 3,
+            "executedBranches": 3,
+            "executablePaths": 2,
+            "executedPaths": 2,
+            "ccn": 2
+        },
+        "App\\Policies\\BookingPolicy::cancel": {
+            "startLine": 20,
+            "endLine": 23,
+            "executableLines": 1,
+            "executedLines": 1,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 1
+        },
+        "App\\Services\\Booking\\BookingService::atomic": {
+            "startLine": 20,
+            "endLine": 27,
+            "executableLines": 4,
+            "executedLines": 4,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 1
+        },
+        "App\\Services\\Booking\\BookingService::reject": {
+            "startLine": 29,
+            "endLine": 32,
+            "executableLines": 1,
+            "executedLines": 1,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 1
+        },
+        "App\\Services\\Booking\\BookingService::expire": {
+            "startLine": 34,
+            "endLine": 37,
+            "executableLines": 1,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 1
+        },
+        "App\\Services\\Booking\\BookingService::expireLocked": {
+            "startLine": 39,
+            "endLine": 48,
+            "executableLines": 5,
+            "executedLines": 3,
+            "executableBranches": 10,
+            "executedBranches": 2,
+            "executablePaths": 6,
+            "executedPaths": 1,
+            "ccn": 4
+        },
+        "App\\Services\\Booking\\BookingService::create": {
+            "startLine": 50,
+            "endLine": 85,
+            "executableLines": 25,
+            "executedLines": 19,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 11
+        },
+        "App\\Services\\Booking\\BookingService::cancel": {
+            "startLine": 87,
+            "endLine": 104,
+            "executableLines": 12,
+            "executedLines": 12,
+            "executableBranches": 1,
+            "executedBranches": 1,
+            "executablePaths": 1,
+            "executedPaths": 1,
+            "ccn": 5
+        },
+        "App\\Services\\Booking\\BookingService::maintenance": {
+            "startLine": 106,
+            "endLine": 125,
+            "executableLines": 13,
+            "executedLines": 0,
+            "executableBranches": 1,
+            "executedBranches": 0,
+            "executablePaths": 1,
+            "executedPaths": 0,
+            "ccn": 10
+        }
+    }
+}

@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1795687619">
+  <project timestamp="1795687619" name="Clover Coverage">
+    <package name="App\Http\Controllers\Customer">
+      <file name="D:\CourtBook\app\Http\Controllers\Customer\BookingController.php">
+        <class name="App\Http\Controllers\Customer\BookingController" namespace="App\Http\Controllers\Customer">
+          <metrics complexity="5" methods="4" coveredmethods="1" conditionals="7" coveredconditionals="1" statements="13" coveredstatements="3" elements="24" coveredelements="5"/>
+        </class>
+        <line num="15" type="method" name="index" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="17" type="stmt" count="0"/>
+        <line num="18" type="stmt" count="0"/>
+        <line num="19" type="stmt" count="0"/>
+        <line num="21" type="stmt" count="0"/>
+        <line num="24" type="method" name="store" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="26" type="stmt" count="0"/>
+        <line num="28" type="stmt" count="0"/>
+        <line num="31" type="method" name="show" visibility="public" complexity="2" crap="6" count="0"/>
+        <line num="33" type="stmt" count="0"/>
+        <line num="34" type="stmt" count="0"/>
+        <line num="35" type="stmt" count="0"/>
+        <line num="37" type="stmt" count="0"/>
+        <line num="40" type="method" name="cancel" visibility="public" complexity="1" crap="1" count="5"/>
+        <line num="42" type="stmt" count="5"/>
+        <line num="43" type="stmt" count="3"/>
+        <line num="45" type="stmt" count="2"/>
+        <metrics loc="48" ncloc="48" classes="1" methods="4" coveredmethods="1" conditionals="7" coveredconditionals="1" statements="13" coveredstatements="3" elements="24" coveredelements="5"/>
+      </file>
+    </package>
+    <package name="App\Models">
+      <file name="D:\CourtBook\app\Models\Booking.php">
+        <class name="App\Models\Booking" namespace="App\Models">
+          <metrics complexity="9" methods="7" coveredmethods="1" conditionals="17" coveredconditionals="8" statements="7" coveredstatements="2" elements="31" coveredelements="11"/>
+        </class>
+        <line num="11" type="method" name="casts" visibility="protected" complexity="1" crap="1" count="28"/>
+        <line num="13" type="stmt" count="28"/>
+        <line num="16" type="method" name="court" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="18" type="stmt" count="0"/>
+        <line num="21" type="method" name="user" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="23" type="stmt" count="0"/>
+        <line num="26" type="method" name="payments" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="28" type="stmt" count="0"/>
+        <line num="31" type="method" name="refunds" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="33" type="stmt" count="0"/>
+        <line num="36" type="method" name="remaining" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="38" type="stmt" count="0"/>
+        <line num="41" type="method" name="canCancel" visibility="public" complexity="3" crap="4.12" count="19"/>
+        <line num="43" type="stmt" count="19"/>
+        <metrics loc="46" ncloc="46" classes="1" methods="7" coveredmethods="1" conditionals="17" coveredconditionals="8" statements="7" coveredstatements="2" elements="31" coveredelements="11"/>
+      </file>
+    </package>
+    <package name="App\Policies">
+      <file name="D:\CourtBook\app\Policies\BookingPolicy.php">
+        <class name="App\Policies\BookingPolicy" namespace="App\Policies">
+          <metrics complexity="5" methods="3" coveredmethods="2" conditionals="7" coveredconditionals="4" statements="3" coveredstatements="2" elements="13" coveredelements="8"/>
+        </class>
+        <line num="10" type="method" name="view" visibility="public" complexity="2" crap="6" count="0"/>
+        <line num="12" type="stmt" count="0"/>
+        <line num="15" type="method" name="pay" visibility="public" complexity="2" crap="2" count="9"/>
+        <line num="17" type="stmt" count="9"/>
+        <line num="20" type="method" name="cancel" visibility="public" complexity="1" crap="1" count="9"/>
+        <line num="22" type="stmt" count="9"/>
+        <metrics loc="25" ncloc="25" classes="1" methods="3" coveredmethods="2" conditionals="7" coveredconditionals="4" statements="3" coveredstatements="2" elements="13" coveredelements="8"/>
+      </file>
+    </package>
+    <package name="App\Services\Booking">
+      <file name="D:\CourtBook\app\Services\Booking\BookingService.php">
+        <class name="App\Services\Booking\BookingService" namespace="App\Services\Booking">
+          <metrics complexity="33" methods="7" coveredmethods="4" conditionals="16" coveredconditionals="6" statements="61" coveredstatements="39" elements="84" coveredelements="49"/>
+        </class>
+        <line num="20" type="method" name="atomic" visibility="public" complexity="1" crap="1" count="10"/>
+        <line num="22" type="stmt" count="10"/>
+        <line num="23" type="stmt" count="10"/>
+        <line num="25" type="stmt" count="10"/>
+        <line num="26" type="stmt" count="10"/>
+        <line num="29" type="method" name="reject" visibility="public" complexity="1" crap="1" count="5"/>
+        <line num="31" type="stmt" count="5"/>
+        <line num="34" type="method" name="expire" visibility="public" complexity="1" crap="2" count="0"/>
+        <line num="36" type="stmt" count="0"/>
+        <line num="39" type="method" name="expireLocked" visibility="public" complexity="4" crap="13.26" count="10"/>
+        <line num="41" type="stmt" count="10"/>
+        <line num="42" type="stmt" count="10"/>
+        <line num="43" type="stmt" count="0"/>
+        <line num="44" type="stmt" count="0"/>
+        <line num="47" type="stmt" count="10"/>
+        <line num="50" type="method" name="create" visibility="public" complexity="11" crap="11" count="10"/>
+        <line num="52" type="stmt" count="10"/>
+        <line num="53" type="stmt" count="10"/>
+        <line num="54" type="stmt" count="10"/>
+        <line num="55" type="stmt" count="10"/>
+        <line num="56" type="stmt" count="10"/>
+        <line num="57" type="stmt" count="10"/>
+        <line num="58" type="stmt" count="10"/>
+        <line num="59" type="stmt" count="10"/>
+        <line num="60" type="stmt" count="0"/>
+        <line num="62" type="stmt" count="10"/>
+        <line num="63" type="stmt" count="0"/>
+        <line num="65" type="stmt" count="10"/>
+        <line num="66" type="stmt" count="0"/>
+        <line num="68" type="stmt" count="10"/>
+        <line num="69" type="stmt" count="0"/>
+        <line num="71" type="stmt" count="10"/>
+        <line num="72" type="stmt" count="0"/>
+        <line num="74" type="stmt" count="10"/>
+        <line num="75" type="stmt" count="0"/>
+        <line num="77" type="stmt" count="10"/>
+        <line num="78" type="stmt" count="10"/>
+        <line num="79" type="stmt" count="10"/>
+        <line num="80" type="stmt" count="10"/>
+        <line num="83" type="stmt" count="10"/>
+        <line num="84" type="stmt" count="10"/>
+        <line num="87" type="method" name="cancel" visibility="public" complexity="5" crap="5" count="9"/>
+        <line num="89" type="stmt" count="9"/>
+        <line num="90" type="stmt" count="9"/>
+        <line num="91" type="stmt" count="9"/>
+        <line num="92" type="stmt" count="9"/>
+        <line num="93" type="stmt" count="1"/>
+        <line num="95" type="stmt" count="8"/>
+        <line num="96" type="stmt" count="4"/>
+        <line num="98" type="stmt" count="5"/>
+        <line num="99" type="stmt" count="5"/>
+        <line num="100" type="stmt" count="5"/>
+        <line num="101" type="stmt" count="3"/>
+        <line num="103" type="stmt" count="9"/>
+        <line num="106" type="method" name="maintenance" visibility="public" complexity="10" crap="110" count="0"/>
+        <line num="108" type="stmt" count="0"/>
+        <line num="109" type="stmt" count="0"/>
+        <line num="110" type="stmt" count="0"/>
+        <line num="111" type="stmt" count="0"/>
+        <line num="112" type="stmt" count="0"/>
+        <line num="113" type="stmt" count="0"/>
+        <line num="115" type="stmt" count="0"/>
+        <line num="116" type="stmt" count="0"/>
+        <line num="118" type="stmt" count="0"/>
+        <line num="119" type="stmt" count="0"/>
+        <line num="120" type="stmt" count="0"/>
+        <line num="123" type="stmt" count="0"/>
+        <line num="124" type="stmt" count="0"/>
+        <metrics loc="127" ncloc="126" classes="1" methods="7" coveredmethods="4" conditionals="16" coveredconditionals="6" statements="61" coveredstatements="39" elements="84" coveredelements="49"/>
+      </file>
+    </package>
+    <metrics files="4" loc="246" ncloc="245" classes="4" methods="21" coveredmethods="8" conditionals="47" coveredconditionals="19" statements="84" coveredstatements="46" elements="152" coveredelements="73"/>
+  </project>
+</coverage>
