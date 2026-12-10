@@ -1,0 +1,56 @@
+[
+  {
+    "id": "EXP-01",
+    "description": "Beranda publik dan proteksi riwayat tanpa login",
+    "startedAt": "2026-11-12T12:38:45.054Z",
+    "details": "Pengunjung diarahkan dari /bookings ke /login.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/login",
+    "finishedAt": "2026-11-12T12:38:45.513Z"
+  },
+  {
+    "id": "EXP-02",
+    "description": "Pencarian, filter tenis, dan hasil kosong",
+    "startedAt": "2026-11-12T12:38:45.719Z",
+    "details": "Gabungan pencarian dan filter menghasilkan lapangan sesuai; query tanpa kecocokan menampilkan pesan kosong.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/courts?q=TidakAda-20261112-193841&sport=tennis",
+    "finishedAt": "2026-11-12T12:38:46.205Z"
+  },
+  {
+    "id": "EXP-03",
+    "description": "Validasi form pemulihan password tanpa email",
+    "startedAt": "2026-11-12T12:38:46.326Z",
+    "details": "Email kosong ditolak. Pengiriman/reset token lengkap tidak diuji pada eksplorasi ini.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/forgot-password",
+    "finishedAt": "2026-11-12T12:38:46.567Z"
+  },
+  {
+    "id": "EXP-04",
+    "description": "Registrasi akun Pelanggan khusus pengujian",
+    "startedAt": "2026-11-12T12:38:46.766Z",
+    "details": "Akun uji modul3.docker.20261112-193841@courtbook.test dibuat melalui UI dan masuk ke riwayat kosong.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/bookings",
+    "finishedAt": "2026-11-12T12:38:47.346Z"
+  },
+  {
+    "id": "EXP-05",
+    "description": "Jadwal, harga dua jam, dan pembuatan booking belum dibayar",
+    "startedAt": "2026-11-12T12:38:47.915Z",
+    "status": "Perlu investigasi",
+    "error": "TimeoutError: locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Lanjut: periksa pesanan', exact: true })\u001b[22m\n",
+    "url": "http://127.0.0.1:8000/courts/4?date=2026-11-15",
+    "finishedAt": "2026-11-12T12:39:18.167Z"
+  },
+  {
+    "id": "EXP-07",
+    "description": "Logout dan login ulang dengan akun uji",
+    "startedAt": "2026-11-12T12:39:18.353Z",
+    "details": "Logout mengakhiri akses; login benar memulihkan sesi akun uji.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/bookings",
+    "finishedAt": "2026-11-12T12:39:19.267Z"
+  }
+]

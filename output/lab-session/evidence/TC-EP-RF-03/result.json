@@ -1,0 +1,78 @@
+{
+  "id": "TC-EP-RF-03",
+  "length": 100,
+  "startedAt": "2026-11-12T12:02:59.910Z",
+  "errors": [],
+  "fixture": {
+    "id": 8,
+    "code": "CB-DUL0DG85C2",
+    "court_id": 11,
+    "starts_at": "2026-11-15T10:00:00+07:00",
+    "paid_amount": 200000,
+    "note": "Fixture pembayaran lokal; bukan transaksi provider nyata."
+  },
+  "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+  "before": {
+    "booking": {
+      "id": 8,
+      "code": "CB-DUL0DG85C2",
+      "court_id": 11,
+      "user_id": 1,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "paid_amount": 200000,
+      "total": 200000,
+      "starts_at": "2026-11-15 10:00:00",
+      "ends_at": "2026-11-15 12:00:00",
+      "cancellation_reason": null
+    },
+    "reservations": [
+      {
+        "id": 15,
+        "court_id": 11,
+        "starts_at": "2026-11-15 10:00:00",
+        "booking_id": 8
+      },
+      {
+        "id": 16,
+        "court_id": 11,
+        "starts_at": "2026-11-15 11:00:00",
+        "booking_id": 8
+      }
+    ],
+    "refunds": []
+  },
+  "submittedLength": 100,
+  "csrfPresent": true,
+  "httpStatus": 302,
+  "url": "http://127.0.0.1:8013/refunds",
+  "after": {
+    "booking": {
+      "id": 8,
+      "code": "CB-DUL0DG85C2",
+      "court_id": 11,
+      "user_id": 1,
+      "status": "cancelled",
+      "payment_status": "paid",
+      "paid_amount": 200000,
+      "total": 200000,
+      "starts_at": "2026-11-15 10:00:00",
+      "ends_at": "2026-11-15 12:00:00",
+      "cancellation_reason": "Dibatalkan pelanggan."
+    },
+    "reservations": [],
+    "refunds": [
+      {
+        "id": 6,
+        "booking_id": 8,
+        "reference": "cancel-8",
+        "amount": 200000,
+        "reason": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+        "status": "requested"
+      }
+    ]
+  },
+  "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-DUL0DG85C2\nRp200.000\n\nLapangan Tenis Uji TC-EP-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:03 WIB · Diperbarui 12 Nov 2026, 19:03 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-BWDDMAZHL6\nRp200.000\n\nLapangan Tenis Uji TC-BVA-RF-05\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:02 WIB · Diperbarui 12 Nov 2026, 19:02 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-TQKLAAAMEI\nRp200.000\n\nLapangan Tenis Uji TC-BVA-RF-04\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata\n\nDiajukan 12 Nov 2026, 19:02 WIB · Diperbarui 12 Nov 2026, 19:02 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-ZRJHWWLR3Z\nRp200.000\n\nLapangan Tenis Uji TC-BVA-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:02 WIB · Diperbarui 12 Nov 2026, 19:02 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-MYSAQ3YTJJ\nRp200.000\n\nLapangan Tenis Uji TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:02 WIB · Diperbarui 12 Nov 2026, 19:02 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-SYTJUTWV16\nRp200.000\n\nLapangan Tenis Uji TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:02 WIB · Diperbarui 12 Nov 2026, 19:02 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+  "status": "Lulus",
+  "finishedAt": "2026-11-12T12:03:02.061Z"
+}

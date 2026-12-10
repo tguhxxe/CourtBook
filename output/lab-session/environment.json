@@ -1,0 +1,8 @@
+{
+  "php": "PHP 8.4.27 (cli) (built: Oct 26 2026 09:50:21) (NTS Visual C++ 2022 x64)",
+  "node": "v22.12.0",
+  "laravel": "Laravel Framework 12.69.3",
+  "database": "output\\lab-session\\lab-session-2.sqlite",
+  "base": "http://127.0.0.1:8013",
+  "method": "Automated Edge browser run by Codex; manual student demonstration still required."
+}

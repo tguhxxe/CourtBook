@@ -1,0 +1,816 @@
+{
+  "method": "Browser automation assisted by Codex (not a manual run by the student).",
+  "base": "http://127.0.0.1:8000",
+  "browser": "157.0.4341.46",
+  "platform": "win32",
+  "startedAt": "2026-11-12T12:38:44.809Z",
+  "cases": [
+    {
+      "id": "TC-BVA-RF-01",
+      "length": 5,
+      "startedAt": "2026-11-12T12:39:19.415Z",
+      "errors": [],
+      "fixture": {
+        "id": 1,
+        "code": "CB-J9W0CQQJ4V",
+        "court_id": 5,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "Batal",
+      "before": {
+        "booking": {
+          "id": 1,
+          "code": "CB-J9W0CQQJ4V",
+          "court_id": 5,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 1,
+            "court_id": 5,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 1
+          },
+          {
+            "id": 2,
+            "court_id": 5,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 1
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 5,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/refunds",
+      "after": {
+        "booking": {
+          "id": 1,
+          "code": "CB-J9W0CQQJ4V",
+          "court_id": 5,
+          "user_id": 3,
+          "status": "cancelled",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": "Dibatalkan pelanggan."
+        },
+        "reservations": [],
+        "refunds": [
+          {
+            "id": 1,
+            "booking_id": 1,
+            "reference": "cancel-1",
+            "amount": 200000,
+            "reason": "Batal",
+            "status": "requested"
+          }
+        ]
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:21.883Z"
+    },
+    {
+      "id": "TC-BVA-RF-02",
+      "length": 6,
+      "startedAt": "2026-11-12T12:39:21.985Z",
+      "errors": [],
+      "fixture": {
+        "id": 2,
+        "code": "CB-TV0XJZZK0U",
+        "court_id": 6,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "BatalB",
+      "before": {
+        "booking": {
+          "id": 2,
+          "code": "CB-TV0XJZZK0U",
+          "court_id": 6,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 3,
+            "court_id": 6,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 2
+          },
+          {
+            "id": 4,
+            "court_id": 6,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 2
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 6,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/refunds",
+      "after": {
+        "booking": {
+          "id": 2,
+          "code": "CB-TV0XJZZK0U",
+          "court_id": 6,
+          "user_id": 3,
+          "status": "cancelled",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": "Dibatalkan pelanggan."
+        },
+        "reservations": [],
+        "refunds": [
+          {
+            "id": 2,
+            "booking_id": 2,
+            "reference": "cancel-2",
+            "amount": 200000,
+            "reason": "BatalB",
+            "status": "requested"
+          }
+        ]
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-TV0XJZZK0U\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:24.346Z"
+    },
+    {
+      "id": "TC-BVA-RF-03",
+      "length": 100,
+      "startedAt": "2026-11-12T12:39:24.464Z",
+      "errors": [],
+      "fixture": {
+        "id": 3,
+        "code": "CB-3GK3SYZBXH",
+        "court_id": 7,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+      "before": {
+        "booking": {
+          "id": 3,
+          "code": "CB-3GK3SYZBXH",
+          "court_id": 7,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 5,
+            "court_id": 7,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 3
+          },
+          {
+            "id": 6,
+            "court_id": 7,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 3
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 100,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/refunds",
+      "after": {
+        "booking": {
+          "id": 3,
+          "code": "CB-3GK3SYZBXH",
+          "court_id": 7,
+          "user_id": 3,
+          "status": "cancelled",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": "Dibatalkan pelanggan."
+        },
+        "reservations": [],
+        "refunds": [
+          {
+            "id": 3,
+            "booking_id": 3,
+            "reference": "cancel-3",
+            "amount": 200000,
+            "reason": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+            "status": "requested"
+          }
+        ]
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-3GK3SYZBXH\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-TV0XJZZK0U\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:26.805Z"
+    },
+    {
+      "id": "TC-BVA-RF-04",
+      "length": 199,
+      "startedAt": "2026-11-12T12:39:26.960Z",
+      "errors": [],
+      "fixture": {
+        "id": 4,
+        "code": "CB-J253ULNGT2",
+        "court_id": 8,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata",
+      "before": {
+        "booking": {
+          "id": 4,
+          "code": "CB-J253ULNGT2",
+          "court_id": 8,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 7,
+            "court_id": 8,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 4
+          },
+          {
+            "id": 8,
+            "court_id": 8,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 4
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 199,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/refunds",
+      "after": {
+        "booking": {
+          "id": 4,
+          "code": "CB-J253ULNGT2",
+          "court_id": 8,
+          "user_id": 3,
+          "status": "cancelled",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": "Dibatalkan pelanggan."
+        },
+        "reservations": [],
+        "refunds": [
+          {
+            "id": 4,
+            "booking_id": 4,
+            "reference": "cancel-4",
+            "amount": 200000,
+            "reason": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata",
+            "status": "requested"
+          }
+        ]
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-J253ULNGT2\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-04\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-3GK3SYZBXH\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-TV0XJZZK0U\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:29.354Z"
+    },
+    {
+      "id": "TC-BVA-RF-05",
+      "length": 200,
+      "startedAt": "2026-11-12T12:39:29.513Z",
+      "errors": [],
+      "fixture": {
+        "id": 5,
+        "code": "CB-23L7ZUOWZF",
+        "court_id": 9,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+      "before": {
+        "booking": {
+          "id": 5,
+          "code": "CB-23L7ZUOWZF",
+          "court_id": 9,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 9,
+            "court_id": 9,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 5
+          },
+          {
+            "id": 10,
+            "court_id": 9,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 5
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 200,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/refunds",
+      "after": {
+        "booking": {
+          "id": 5,
+          "code": "CB-23L7ZUOWZF",
+          "court_id": 9,
+          "user_id": 3,
+          "status": "cancelled",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": "Dibatalkan pelanggan."
+        },
+        "reservations": [],
+        "refunds": [
+          {
+            "id": 5,
+            "booking_id": 5,
+            "reference": "cancel-5",
+            "amount": 200000,
+            "reason": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+            "status": "requested"
+          }
+        ]
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-23L7ZUOWZF\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-05\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J253ULNGT2\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-04\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-3GK3SYZBXH\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-TV0XJZZK0U\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:31.829Z"
+    },
+    {
+      "id": "TC-EP-RF-01",
+      "length": 0,
+      "startedAt": "2026-11-12T12:39:31.983Z",
+      "errors": [],
+      "fixture": {
+        "id": 6,
+        "code": "CB-Q2DJ9XLVOK",
+        "court_id": 10,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "",
+      "before": {
+        "booking": {
+          "id": 6,
+          "code": "CB-Q2DJ9XLVOK",
+          "court_id": 10,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 11,
+            "court_id": 10,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 6
+          },
+          {
+            "id": 12,
+            "court_id": 10,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 6
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 0,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/bookings/6",
+      "after": {
+        "booking": {
+          "id": 6,
+          "code": "CB-Q2DJ9XLVOK",
+          "court_id": 10,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 11,
+            "court_id": 10,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 6
+          },
+          {
+            "id": 12,
+            "court_id": 10,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 6
+          }
+        ],
+        "refunds": []
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nPeriksa kembali data Anda.\nalasan refund wajib diisi.\n← Booking saya\n\nPesanan CB-Q2DJ9XLVOK\n\nDetail pesananmu.\n\nJadwal, status, dan catatan pembayaran pesananmu.\n\nIlustrasi olahraga\nPembayaran berhasil. Booking sudah lunas.\nMOD3 20261112-193841 TC-EP-RF-01\nTanggal\nMinggu, 15 November 2026\nJam bermain\n10:00–12:00 WIB / 2 jam\nDikonfirmasi\nLunas / berhasil\nTotal sewa\n2 jam × Rp100.000\nRp200.000\nSudah dibayar\nRp200.000\nSisa tagihan\nRp0\n\nJadwal tidak dapat diubah setelah dipesan.\n\nSiap untuk bermain\n\nPesanan sudah dikonfirmasi dan lunas. Datang sesuai jadwal dan simpan kode pesanan CB-Q2DJ9XLVOK.\n\nLihat booking saya\nRiwayat pembayaran (1)\nKetentuan pembayaran & pembatalan\nIngin membatalkan dan mengajukan refund?\nAjukan refund\n\nBatalkan booking ini dan ajukan pengembalian dana Rp200.000 yang sudah dibayar. Admin akan meninjau permintaan Anda.\n\nTersedia minimal 24 jam sebelum jadwal. Pengajuan melepaskan jadwal booking. Refund ditangani manual oleh admin.\n\nAlasan refund\nalasan refund wajib diisi.\nAjukan refund & batalkan booking\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "validation": "alasan refund wajib diisi.",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:34.358Z"
+    },
+    {
+      "id": "TC-EP-RF-02",
+      "length": 4,
+      "startedAt": "2026-11-12T12:39:34.515Z",
+      "errors": [],
+      "fixture": {
+        "id": 7,
+        "code": "CB-KRGMEGWWWO",
+        "court_id": 11,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "Bata",
+      "before": {
+        "booking": {
+          "id": 7,
+          "code": "CB-KRGMEGWWWO",
+          "court_id": 11,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 13,
+            "court_id": 11,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 7
+          },
+          {
+            "id": 14,
+            "court_id": 11,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 7
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 4,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/bookings/7",
+      "after": {
+        "booking": {
+          "id": 7,
+          "code": "CB-KRGMEGWWWO",
+          "court_id": 11,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 13,
+            "court_id": 11,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 7
+          },
+          {
+            "id": 14,
+            "court_id": 11,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 7
+          }
+        ],
+        "refunds": []
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nPeriksa kembali data Anda.\nalasan refund minimal 5 karakter.\n← Booking saya\n\nPesanan CB-KRGMEGWWWO\n\nDetail pesananmu.\n\nJadwal, status, dan catatan pembayaran pesananmu.\n\nIlustrasi olahraga\nPembayaran berhasil. Booking sudah lunas.\nMOD3 20261112-193841 TC-EP-RF-02\nTanggal\nMinggu, 15 November 2026\nJam bermain\n10:00–12:00 WIB / 2 jam\nDikonfirmasi\nLunas / berhasil\nTotal sewa\n2 jam × Rp100.000\nRp200.000\nSudah dibayar\nRp200.000\nSisa tagihan\nRp0\n\nJadwal tidak dapat diubah setelah dipesan.\n\nSiap untuk bermain\n\nPesanan sudah dikonfirmasi dan lunas. Datang sesuai jadwal dan simpan kode pesanan CB-KRGMEGWWWO.\n\nLihat booking saya\nRiwayat pembayaran (1)\nKetentuan pembayaran & pembatalan\nIngin membatalkan dan mengajukan refund?\nAjukan refund\n\nBatalkan booking ini dan ajukan pengembalian dana Rp200.000 yang sudah dibayar. Admin akan meninjau permintaan Anda.\n\nTersedia minimal 24 jam sebelum jadwal. Pengajuan melepaskan jadwal booking. Refund ditangani manual oleh admin.\n\nAlasan refund\nalasan refund minimal 5 karakter.\nAjukan refund & batalkan booking\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "validation": "alasan refund minimal 5 karakter.",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:36.987Z"
+    },
+    {
+      "id": "TC-EP-RF-03",
+      "length": 100,
+      "startedAt": "2026-11-12T12:39:37.150Z",
+      "errors": [],
+      "fixture": {
+        "id": 8,
+        "code": "CB-CFP7X9OKEA",
+        "court_id": 12,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+      "before": {
+        "booking": {
+          "id": 8,
+          "code": "CB-CFP7X9OKEA",
+          "court_id": 12,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 15,
+            "court_id": 12,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 8
+          },
+          {
+            "id": 16,
+            "court_id": 12,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 8
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 100,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/refunds",
+      "after": {
+        "booking": {
+          "id": 8,
+          "code": "CB-CFP7X9OKEA",
+          "court_id": 12,
+          "user_id": 3,
+          "status": "cancelled",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": "Dibatalkan pelanggan."
+        },
+        "reservations": [],
+        "refunds": [
+          {
+            "id": 6,
+            "booking_id": 8,
+            "reference": "cancel-8",
+            "amount": 200000,
+            "reason": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+            "status": "requested"
+          }
+        ]
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-CFP7X9OKEA\nRp200.000\n\nMOD3 20261112-193841 TC-EP-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-23L7ZUOWZF\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-05\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J253ULNGT2\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-04\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-3GK3SYZBXH\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-TV0XJZZK0U\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:39.400Z"
+    },
+    {
+      "id": "TC-EP-RF-04",
+      "length": 201,
+      "startedAt": "2026-11-12T12:39:39.559Z",
+      "errors": [],
+      "fixture": {
+        "id": 9,
+        "code": "CB-PLZJKGGS3V",
+        "court_id": 13,
+        "starts_at": "2026-11-15T10:00:00+07:00",
+        "paid_amount": 200000,
+        "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+      },
+      "htmlMaxLengthBefore": "200",
+      "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalB",
+      "before": {
+        "booking": {
+          "id": 9,
+          "code": "CB-PLZJKGGS3V",
+          "court_id": 13,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 17,
+            "court_id": 13,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 9
+          },
+          {
+            "id": 18,
+            "court_id": 13,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 9
+          }
+        ],
+        "refunds": []
+      },
+      "submittedLength": 201,
+      "csrfPresent": true,
+      "httpStatus": 302,
+      "url": "http://127.0.0.1:8000/bookings/9",
+      "after": {
+        "booking": {
+          "id": 9,
+          "code": "CB-PLZJKGGS3V",
+          "court_id": 13,
+          "user_id": 3,
+          "status": "confirmed",
+          "payment_status": "paid",
+          "paid_amount": 200000,
+          "total": 200000,
+          "starts_at": "2026-11-15T03:00:00.000000Z",
+          "ends_at": "2026-11-15T05:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "reservations": [
+          {
+            "id": 17,
+            "court_id": 13,
+            "starts_at": "2026-11-15 10:00:00",
+            "booking_id": 9
+          },
+          {
+            "id": 18,
+            "court_id": 13,
+            "starts_at": "2026-11-15 11:00:00",
+            "booking_id": 9
+          }
+        ],
+        "refunds": []
+      },
+      "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nPeriksa kembali data Anda.\nalasan refund maksimal 200 karakter.\n← Booking saya\n\nPesanan CB-PLZJKGGS3V\n\nDetail pesananmu.\n\nJadwal, status, dan catatan pembayaran pesananmu.\n\nIlustrasi olahraga\nPembayaran berhasil. Booking sudah lunas.\nMOD3 20261112-193841 TC-EP-RF-04\nTanggal\nMinggu, 15 November 2026\nJam bermain\n10:00–12:00 WIB / 2 jam\nDikonfirmasi\nLunas / berhasil\nTotal sewa\n2 jam × Rp100.000\nRp200.000\nSudah dibayar\nRp200.000\nSisa tagihan\nRp0\n\nJadwal tidak dapat diubah setelah dipesan.\n\nSiap untuk bermain\n\nPesanan sudah dikonfirmasi dan lunas. Datang sesuai jadwal dan simpan kode pesanan CB-PLZJKGGS3V.\n\nLihat booking saya\nRiwayat pembayaran (1)\nKetentuan pembayaran & pembatalan\nIngin membatalkan dan mengajukan refund?\nAjukan refund\n\nBatalkan booking ini dan ajukan pengembalian dana Rp200.000 yang sudah dibayar. Admin akan meninjau permintaan Anda.\n\nTersedia minimal 24 jam sebelum jadwal. Pengajuan melepaskan jadwal booking. Refund ditangani manual oleh admin.\n\nAlasan refund\nalasan refund maksimal 200 karakter.\nAjukan refund & batalkan booking\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+      "validation": "alasan refund maksimal 200 karakter.",
+      "status": "Lulus",
+      "finishedAt": "2026-11-12T12:39:41.945Z"
+    }
+  ],
+  "exploration": [
+    {
+      "id": "EXP-01",
+      "description": "Beranda publik dan proteksi riwayat tanpa login",
+      "startedAt": "2026-11-12T12:38:45.054Z",
+      "details": "Pengunjung diarahkan dari /bookings ke /login.",
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/login",
+      "finishedAt": "2026-11-12T12:38:45.513Z"
+    },
+    {
+      "id": "EXP-02",
+      "description": "Pencarian, filter tenis, dan hasil kosong",
+      "startedAt": "2026-11-12T12:38:45.719Z",
+      "details": "Gabungan pencarian dan filter menghasilkan lapangan sesuai; query tanpa kecocokan menampilkan pesan kosong.",
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/courts?q=TidakAda-20261112-193841&sport=tennis",
+      "finishedAt": "2026-11-12T12:38:46.205Z"
+    },
+    {
+      "id": "EXP-03",
+      "description": "Validasi form pemulihan password tanpa email",
+      "startedAt": "2026-11-12T12:38:46.326Z",
+      "details": "Email kosong ditolak. Pengiriman/reset token lengkap tidak diuji pada eksplorasi ini.",
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/forgot-password",
+      "finishedAt": "2026-11-12T12:38:46.567Z"
+    },
+    {
+      "id": "EXP-04",
+      "description": "Registrasi akun Pelanggan khusus pengujian",
+      "startedAt": "2026-11-12T12:38:46.766Z",
+      "details": "Akun uji modul3.docker.20261112-193841@courtbook.test dibuat melalui UI dan masuk ke riwayat kosong.",
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/bookings",
+      "finishedAt": "2026-11-12T12:38:47.346Z"
+    },
+    {
+      "id": "EXP-05",
+      "description": "Jadwal, harga dua jam, dan pembuatan booking belum dibayar",
+      "startedAt": "2026-11-12T12:40:38.729Z",
+      "details": {
+        "booking": {
+          "id": 10,
+          "code": "CB-XD7S3AJ7FU",
+          "court_id": 4,
+          "user_id": 3,
+          "status": "held",
+          "payment_status": "unpaid",
+          "paid_amount": 0,
+          "total": 200000,
+          "starts_at": "2026-11-15T08:00:00.000000Z",
+          "ends_at": "2026-11-15T10:00:00.000000Z",
+          "cancellation_reason": null
+        },
+        "slots": 2,
+        "note": "Booking dibuat melalui UI; tidak memulai pembayaran eksternal."
+      },
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/bookings/10",
+      "finishedAt": "2026-11-12T12:40:39.569Z"
+    },
+    {
+      "id": "EXP-06",
+      "description": "Pembatalan booking belum dibayar dan riwayat",
+      "startedAt": "2026-11-12T12:40:39.741Z",
+      "details": {
+        "booking": "CB-XD7S3AJ7FU",
+        "status": "cancelled",
+        "slots": 0,
+        "refunds": 0
+      },
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/bookings?status=cancelled",
+      "finishedAt": "2026-11-12T12:40:41.115Z"
+    },
+    {
+      "id": "EXP-07",
+      "description": "Logout dan login ulang dengan akun uji",
+      "startedAt": "2026-11-12T12:40:41.274Z",
+      "details": "Logout mengakhiri akses; login benar memulihkan sesi akun uji.",
+      "status": "Lulus",
+      "url": "http://127.0.0.1:8000/bookings",
+      "finishedAt": "2026-11-12T12:40:42.176Z"
+    }
+  ],
+  "pageErrors": [],
+  "finishedAt": "2026-11-12T12:39:42.098Z",
+  "explorationFinishedAt": "2026-11-12T12:40:42.360Z"
+}

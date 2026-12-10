@@ -1,0 +1,47 @@
+[
+  {
+    "id": "TC-BVA-RF-01",
+    "input": "Batal",
+    "valid": true
+  },
+  {
+    "id": "TC-BVA-RF-02",
+    "input": "BatalB",
+    "valid": true
+  },
+  {
+    "id": "TC-BVA-RF-03",
+    "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+    "valid": true
+  },
+  {
+    "id": "TC-BVA-RF-04",
+    "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata",
+    "valid": true
+  },
+  {
+    "id": "TC-BVA-RF-05",
+    "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+    "valid": true
+  },
+  {
+    "id": "TC-EP-RF-01",
+    "input": "",
+    "valid": false
+  },
+  {
+    "id": "TC-EP-RF-02",
+    "input": "Bata",
+    "valid": false
+  },
+  {
+    "id": "TC-EP-RF-03",
+    "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+    "valid": true
+  },
+  {
+    "id": "TC-EP-RF-04",
+    "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalB",
+    "valid": false
+  }
+]

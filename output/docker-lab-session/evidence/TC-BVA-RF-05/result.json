@@ -1,0 +1,78 @@
+{
+  "id": "TC-BVA-RF-05",
+  "length": 200,
+  "startedAt": "2026-11-12T12:39:29.513Z",
+  "errors": [],
+  "fixture": {
+    "id": 5,
+    "code": "CB-23L7ZUOWZF",
+    "court_id": 9,
+    "starts_at": "2026-11-15T10:00:00+07:00",
+    "paid_amount": 200000,
+    "note": "Fixture pembayaran lokal Docker; bukan transaksi provider."
+  },
+  "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+  "before": {
+    "booking": {
+      "id": 5,
+      "code": "CB-23L7ZUOWZF",
+      "court_id": 9,
+      "user_id": 3,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "paid_amount": 200000,
+      "total": 200000,
+      "starts_at": "2026-11-15T03:00:00.000000Z",
+      "ends_at": "2026-11-15T05:00:00.000000Z",
+      "cancellation_reason": null
+    },
+    "reservations": [
+      {
+        "id": 9,
+        "court_id": 9,
+        "starts_at": "2026-11-15 10:00:00",
+        "booking_id": 5
+      },
+      {
+        "id": 10,
+        "court_id": 9,
+        "starts_at": "2026-11-15 11:00:00",
+        "booking_id": 5
+      }
+    ],
+    "refunds": []
+  },
+  "submittedLength": 200,
+  "csrfPresent": true,
+  "httpStatus": 302,
+  "url": "http://127.0.0.1:8000/refunds",
+  "after": {
+    "booking": {
+      "id": 5,
+      "code": "CB-23L7ZUOWZF",
+      "court_id": 9,
+      "user_id": 3,
+      "status": "cancelled",
+      "payment_status": "paid",
+      "paid_amount": 200000,
+      "total": 200000,
+      "starts_at": "2026-11-15T03:00:00.000000Z",
+      "ends_at": "2026-11-15T05:00:00.000000Z",
+      "cancellation_reason": "Dibatalkan pelanggan."
+    },
+    "reservations": [],
+    "refunds": [
+      {
+        "id": 5,
+        "booking_id": 5,
+        "reference": "cancel-5",
+        "amount": 200000,
+        "reason": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal",
+        "status": "requested"
+      }
+    ]
+  },
+  "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nRefund diajukan dan booking dibatalkan. Admin akan meninjau permintaan Anda.\nRefund saya\n\nPantau pengajuan refund dan catatan penanganan dari admin.\n\nLihat booking saya →\n\nRefund ditinjau dan ditangani admin secara manual. Status penanganan mengikuti catatan admin; halaman ini tidak menjalankan transfer dana.\n\nCara mengajukan refund\nCB-23L7ZUOWZF\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-05\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J253ULNGT2\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-04\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBata\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-3GK3SYZBXH\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-03\n\nDiajukan\n\nAlasan: BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-TV0XJZZK0U\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-02\n\nDiajukan\n\nAlasan: BatalB\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCB-J9W0CQQJ4V\nRp200.000\n\nMOD3 20261112-193841 TC-BVA-RF-01\n\nDiajukan\n\nAlasan: Batal\n\nDiajukan 12 Nov 2026, 19:39 WIB · Diperbarui 12 Nov 2026, 19:39 WIB\n\nBelum ada catatan penanganan dari admin.\n\nLihat detail booking →\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+  "status": "Lulus",
+  "finishedAt": "2026-11-12T12:39:31.829Z"
+}

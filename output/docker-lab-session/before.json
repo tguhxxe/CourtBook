@@ -1,0 +1,40 @@
+{
+  "php": "8.4.27",
+  "laravel": "12.69.3",
+  "os": "Linux",
+  "database": "/data/database.sqlite",
+  "timezone": "Asia/Jakarta",
+  "now": "2026-11-12T19:38:41+07:00",
+  "counts": {
+    "users": 2,
+    "courts": 3,
+    "bookings": 0,
+    "refunds": 0
+  },
+  "activeCourts": [
+    {
+      "id": 1,
+      "name": "Tennis Court A",
+      "sport": "tennis",
+      "hourly_rate": 100000
+    },
+    {
+      "id": 2,
+      "name": "Tennis Court B",
+      "sport": "tennis",
+      "hourly_rate": 100000
+    },
+    {
+      "id": 3,
+      "name": "Mini Soccer Arena",
+      "sport": "soccer",
+      "hourly_rate": 300000
+    }
+  ],
+  "sourceHashes": {
+    "app/Http/Requests/CustomerRefundRequest.php": "5ad5a9de4278d5cfa6a53e6ef581c8ca25db16808bd9fba14485a2405d7ae0cd",
+    "app/Http/Controllers/Customer/RefundController.php": "e3d18c0c07f15d525a6e231b521fff163c7882828f2b9215c9b4da6ff57e9bcc",
+    "app/Services/Booking/BookingService.php": "2fba31fdaa285e871d3fb0d2f89dbd46151e4f7eef68ebc80d01c2635726e942",
+    "resources/views/components/customer-refund-form.blade.php": "59ad9fb4cd5f09eb0123d9148c5a3c3c2f47bb41ff8e288c87256b7060730fdb"
+  }
+}

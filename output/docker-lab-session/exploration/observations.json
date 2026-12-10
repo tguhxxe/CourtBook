@@ -1,0 +1,86 @@
+[
+  {
+    "id": "EXP-01",
+    "description": "Beranda publik dan proteksi riwayat tanpa login",
+    "startedAt": "2026-11-12T12:38:45.054Z",
+    "details": "Pengunjung diarahkan dari /bookings ke /login.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/login",
+    "finishedAt": "2026-11-12T12:38:45.513Z"
+  },
+  {
+    "id": "EXP-02",
+    "description": "Pencarian, filter tenis, dan hasil kosong",
+    "startedAt": "2026-11-12T12:38:45.719Z",
+    "details": "Gabungan pencarian dan filter menghasilkan lapangan sesuai; query tanpa kecocokan menampilkan pesan kosong.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/courts?q=TidakAda-20261112-193841&sport=tennis",
+    "finishedAt": "2026-11-12T12:38:46.205Z"
+  },
+  {
+    "id": "EXP-03",
+    "description": "Validasi form pemulihan password tanpa email",
+    "startedAt": "2026-11-12T12:38:46.326Z",
+    "details": "Email kosong ditolak. Pengiriman/reset token lengkap tidak diuji pada eksplorasi ini.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/forgot-password",
+    "finishedAt": "2026-11-12T12:38:46.567Z"
+  },
+  {
+    "id": "EXP-04",
+    "description": "Registrasi akun Pelanggan khusus pengujian",
+    "startedAt": "2026-11-12T12:38:46.766Z",
+    "details": "Akun uji modul3.docker.20261112-193841@courtbook.test dibuat melalui UI dan masuk ke riwayat kosong.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/bookings",
+    "finishedAt": "2026-11-12T12:38:47.346Z"
+  },
+  {
+    "id": "EXP-05",
+    "description": "Jadwal, harga dua jam, dan pembuatan booking belum dibayar",
+    "startedAt": "2026-11-12T12:40:38.729Z",
+    "details": {
+      "booking": {
+        "id": 10,
+        "code": "CB-XD7S3AJ7FU",
+        "court_id": 4,
+        "user_id": 3,
+        "status": "held",
+        "payment_status": "unpaid",
+        "paid_amount": 0,
+        "total": 200000,
+        "starts_at": "2026-11-15T08:00:00.000000Z",
+        "ends_at": "2026-11-15T10:00:00.000000Z",
+        "cancellation_reason": null
+      },
+      "slots": 2,
+      "note": "Booking dibuat melalui UI; tidak memulai pembayaran eksternal."
+    },
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/bookings/10",
+    "finishedAt": "2026-11-12T12:40:39.569Z"
+  },
+  {
+    "id": "EXP-06",
+    "description": "Pembatalan booking belum dibayar dan riwayat",
+    "startedAt": "2026-11-12T12:40:39.741Z",
+    "details": {
+      "booking": "CB-XD7S3AJ7FU",
+      "status": "cancelled",
+      "slots": 0,
+      "refunds": 0
+    },
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/bookings?status=cancelled",
+    "finishedAt": "2026-11-12T12:40:41.115Z"
+  },
+  {
+    "id": "EXP-07",
+    "description": "Logout dan login ulang dengan akun uji",
+    "startedAt": "2026-11-12T12:40:41.274Z",
+    "details": "Logout mengakhiri akses; login benar memulihkan sesi akun uji.",
+    "status": "Lulus",
+    "url": "http://127.0.0.1:8000/bookings",
+    "finishedAt": "2026-11-12T12:40:42.176Z"
+  }
+]

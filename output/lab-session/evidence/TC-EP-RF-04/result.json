@@ -1,0 +1,84 @@
+{
+  "id": "TC-EP-RF-04",
+  "length": 201,
+  "startedAt": "2026-11-12T12:03:02.278Z",
+  "errors": [],
+  "fixture": {
+    "id": 9,
+    "code": "CB-WZMA72FKPO",
+    "court_id": 12,
+    "starts_at": "2026-11-15T10:00:00+07:00",
+    "paid_amount": 200000,
+    "note": "Fixture pembayaran lokal; bukan transaksi provider nyata."
+  },
+  "htmlMaxLengthBefore": "200",
+  "input": "BatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalBatalB",
+  "before": {
+    "booking": {
+      "id": 9,
+      "code": "CB-WZMA72FKPO",
+      "court_id": 12,
+      "user_id": 1,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "paid_amount": 200000,
+      "total": 200000,
+      "starts_at": "2026-11-15 10:00:00",
+      "ends_at": "2026-11-15 12:00:00",
+      "cancellation_reason": null
+    },
+    "reservations": [
+      {
+        "id": 17,
+        "court_id": 12,
+        "starts_at": "2026-11-15 10:00:00",
+        "booking_id": 9
+      },
+      {
+        "id": 18,
+        "court_id": 12,
+        "starts_at": "2026-11-15 11:00:00",
+        "booking_id": 9
+      }
+    ],
+    "refunds": []
+  },
+  "submittedLength": 201,
+  "csrfPresent": true,
+  "httpStatus": 302,
+  "url": "http://127.0.0.1:8013/bookings/9",
+  "after": {
+    "booking": {
+      "id": 9,
+      "code": "CB-WZMA72FKPO",
+      "court_id": 12,
+      "user_id": 1,
+      "status": "confirmed",
+      "payment_status": "paid",
+      "paid_amount": 200000,
+      "total": 200000,
+      "starts_at": "2026-11-15 10:00:00",
+      "ends_at": "2026-11-15 12:00:00",
+      "cancellation_reason": null
+    },
+    "reservations": [
+      {
+        "id": 17,
+        "court_id": 12,
+        "starts_at": "2026-11-15 10:00:00",
+        "booking_id": 9
+      },
+      {
+        "id": 18,
+        "court_id": 12,
+        "starts_at": "2026-11-15 11:00:00",
+        "booking_id": 9
+      }
+    ],
+    "refunds": []
+  },
+  "pageText": "Lewati ke konten\nCourtBook.\nBeranda\nCari lapangan\nCara booking\nAkun saya\nPeriksa kembali data Anda.\nalasan refund maksimal 200 karakter.\n← Booking saya\n\nPesanan CB-WZMA72FKPO\n\nDetail pesananmu.\n\nJadwal, status, dan catatan pembayaran pesananmu.\n\nIlustrasi olahraga\nPembayaran berhasil. Booking sudah lunas.\nLapangan Tenis Uji TC-EP-RF-04\nTanggal\nMinggu, 15 November 2026\nJam bermain\n10:00–12:00 WIB / 2 jam\nDikonfirmasi\nLunas / berhasil\nTotal sewa\n2 jam × Rp100.000\nRp200.000\nSudah dibayar\nRp200.000\nSisa tagihan\nRp0\n\nJadwal tidak dapat diubah setelah dipesan.\n\nSiap untuk bermain\n\nPesanan sudah dikonfirmasi dan lunas. Datang sesuai jadwal dan simpan kode pesanan CB-WZMA72FKPO.\n\nLihat booking saya\nRiwayat pembayaran (1)\nKetentuan pembayaran & pembatalan\nIngin membatalkan dan mengajukan refund?\nAjukan refund\n\nBatalkan booking ini dan ajukan pengembalian dana Rp200.000 yang sudah dibayar. Admin akan meninjau permintaan Anda.\n\nTersedia minimal 24 jam sebelum jadwal. Pengajuan melepaskan jadwal booking. Refund ditangani manual oleh admin.\n\nAlasan refund\nalasan refund maksimal 200 karakter.\nAjukan refund & batalkan booking\nCourtBook.\n\nWaktu bermain dimulai dari sini.\n\nCari lapangan\nCara booking\nBooking saya\nMetode pembayaran\n\nMetode yang tersedia ditampilkan saat pembayaran.\n\n© 2026 CourtBook\nProyek praktikum PKPL/SQA",
+  "validation": "alasan refund maksimal 200 karakter.",
+  "status": "Lulus",
+  "finishedAt": "2026-11-12T12:03:04.608Z"
+}

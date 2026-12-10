@@ -1,0 +1,107 @@
+{
+  "php": "8.4.27",
+  "laravel": "12.69.3",
+  "containerOs": "Linux",
+  "node": "v22.12.0",
+  "database": "/data/database.sqlite",
+  "base": "http://127.0.0.1:8000",
+  "run": "20261112-193841",
+  "testAccount": "modul3.docker.20261112-193841@courtbook.test",
+  "sourceMatch": {
+    "app/Http/Requests/CustomerRefundRequest.php": true,
+    "app/Http/Controllers/Customer/RefundController.php": true,
+    "app/Services/Booking/BookingService.php": true,
+    "resources/views/components/customer-refund-form.blade.php": true
+  },
+  "containers": [
+    {
+      "Command": "\"/app/docker/entrypo\u2026\"",
+      "CreatedAt": "2026-11-12 19:32:29 +0700 +07",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "healthy",
+      "ID": "7f66c17662f3",
+      "Image": "courtbook-local",
+      "Labels": "com.docker.compose.depends_on=,com.docker.compose.oneoff=False,com.docker.compose.project=courtbook,com.docker.compose.project.config_files=D:\\project\\CourtBook\\compose.yaml,com.docker.compose.project.working_dir=D:\\project\\CourtBook,com.docker.compose.replace=app-1,desktop.docker.io/ports.scheme=v2,desktop.docker.io/ports/8000/tcp=127.0.0.1:8000,com.docker.compose.config-hash=01cd378dd7e75da937d9b1c0e5b6055b1e888e1bce8569fb52989e19041db4e3,com.docker.compose.container-number=1,com.docker.compose.image=sha256:82d939543446b9f3d25b8384e168c26800719ad72b3543a1d27e5533e1478bef,com.docker.compose.service=app,com.docker.compose.version=5.7.0",
+      "LocalVolumes": "2",
+      "Mounts": "courtbook_app-\u2026,courtbook_app-\u2026",
+      "Name": "courtbook-app-1",
+      "Names": "courtbook-app-1",
+      "Networks": "courtbook_default",
+      "Ports": "127.0.0.1:8000->8000/tcp",
+      "Project": "courtbook",
+      "Publishers": [
+        {
+          "URL": "127.0.0.1",
+          "TargetPort": 8000,
+          "PublishedPort": 8000,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "6 minutes ago",
+      "Service": "app",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 6 minutes (healthy)"
+    },
+    {
+      "Command": "\"/app/docker/entrypo\u2026\"",
+      "CreatedAt": "2026-11-12 19:32:30 +0700 +07",
+      "Engine": "",
+      "ExitCode": 0,
+      "Health": "",
+      "ID": "7a4502342dd0",
+      "Image": "courtbook-local",
+      "Labels": "com.docker.compose.container-number=1,com.docker.compose.depends_on=app:service_healthy:false,com.docker.compose.image=sha256:82d939543446b9f3d25b8384e168c26800719ad72b3543a1d27e5533e1478bef,com.docker.compose.project=courtbook,com.docker.compose.project.config_files=D:\\project\\CourtBook\\compose.yaml,com.docker.compose.project.working_dir=D:\\project\\CourtBook,com.docker.compose.service=scheduler,com.docker.compose.version=5.7.0,com.docker.compose.config-hash=e43c73d2514ef6a4e13fed983ccccb9ee3784da03b4eda8ab44d0c0160e2eabd,com.docker.compose.oneoff=False,com.docker.compose.replace=scheduler-1,desktop.docker.io/ports.scheme=v2",
+      "LocalVolumes": "2",
+      "Mounts": "courtbook_app-\u2026,courtbook_app-\u2026",
+      "Name": "courtbook-scheduler-1",
+      "Names": "courtbook-scheduler-1",
+      "Networks": "courtbook_default",
+      "Ports": "8000/tcp",
+      "Project": "courtbook",
+      "Publishers": [
+        {
+          "URL": "",
+          "TargetPort": 8000,
+          "PublishedPort": 0,
+          "Protocol": "tcp"
+        }
+      ],
+      "RunningFor": "6 minutes ago",
+      "Service": "scheduler",
+      "Size": "0B",
+      "State": "running",
+      "Status": "Up 6 minutes"
+    }
+  ],
+  "backup": {
+    "path": "/data/module3-before-20261112-193841.sqlite",
+    "bytes": 159744
+  },
+  "method": "Docker app on localhost:8000; browser automation by Codex; manual student demonstration pending.",
+  "demoFixtures": [
+    {
+      "id": 11,
+      "code": "CB-WCRZECAGIW",
+      "court_id": 14,
+      "starts_at": "2026-11-15T10:00:00+07:00",
+      "paid_amount": 200000,
+      "note": "Fixture pembayaran lokal Docker; bukan transaksi provider.",
+      "demo": "DEMO-BVA-01",
+      "url": "http://127.0.0.1:8000/bookings/11",
+      "status": "Disiapkan; belum diuji manual."
+    },
+    {
+      "id": 12,
+      "code": "CB-E0SYYPFZYQ",
+      "court_id": 15,
+      "starts_at": "2026-11-15T10:00:00+07:00",
+      "paid_amount": 200000,
+      "note": "Fixture pembayaran lokal Docker; bukan transaksi provider.",
+      "demo": "DEMO-EP-04",
+      "url": "http://127.0.0.1:8000/bookings/12",
+      "status": "Disiapkan; belum diuji manual."
+    }
+  ]
+}
